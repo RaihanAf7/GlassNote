@@ -4,7 +4,7 @@
 
 Aplikasi catatan Android berbasis Flutter dengan antarmuka *frosted liquid glass*, enkripsi lokal **AES-256-GCM**, autentikasi biometrik, dan sinkronisasi cloud otomatis via Firebase.
 
-[**Download APK v1.0.0**](https://github.com/RaihanAf7/GlassNote/releases/download/v1.0.0/app-release.apk) •
+[**Download APK v1.0.0**]([https://github.com/RaihanAf7/GlassNote/releases/download/v1.0.0/app-release.apk](https://github.com/RaihanAf7/GlassNote/releases/download/v1.0.0/app-release.apk)) •
 [**Lihat Releases**](https://github.com/RaihanAf7/GlassNote/releases)
 
 ## Tampilan Aplikasi (Screenshot)
@@ -42,7 +42,7 @@ Aplikasi catatan Android berbasis Flutter dengan antarmuka *frosted liquid glass
 
 ## Instalasi (Pengguna Android)
 
-1. Unduh file **`app-release.apk`** dari halaman [GlassNote v1.0.0 Release](https://github.com/RaihanAf7/GlassNote/releases/download/v1.0.0/app-release.apk) (55,2 MB).
+1. Unduh file **`Glass Note.apk`** dari halaman [GlassNote v1.0.0 Release]([https://github.com/RaihanAf7/GlassNote/releases/download/v1.0.0/app-release.apk](https://github.com/RaihanAf7/GlassNote/releases/download/v1.0.0/app-release.apk)) (55,2 MB).
 
 2. Buka file APK yang sudah diunduh di HP Android (Android 8.0+).
 
@@ -72,21 +72,6 @@ flutter pub get
 flutter run
 ```
 
-### Build APK Release
-
-```bash
-# Pastikan release keystore & android/key.properties sudah dikonfigurasi
-flutter clean
-flutter pub get
-flutter build apk --release
-```
-
-File hasil build akan tersedia di:
-
-```text
-build/app/outputs/flutter-apk/app-release.apk
-```
-
 ## Struktur Proyek Singkat
 
 ```text
@@ -103,8 +88,6 @@ GlassNote/
 ## Catatan Keamanan
 
 * `password pemilik` digunakan untuk membungkus kunci enkripsi catatan yang terkunci. Pastikan kamu mengingatnya saat berpindah perangkat baru karena password ini **tidak dapat dipulihkan jika lupa**.
-
-* Jangan pernah mengunggah file `upload-keystore.jks` atau `android/key.properties` ke repository publik.
 
 ## Pengembang
 
