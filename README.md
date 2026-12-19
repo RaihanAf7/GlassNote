@@ -13,7 +13,7 @@ Aplikasi catatan Android berbasis Flutter dengan antarmuka *frosted liquid glass
 
 | Catatan | Cari | Akun | Tema | Pengaturan |
 | :---: | :---: | :---: | :---: | :---: |
-| <img src="WhatsApp%20Image%202026-12-19%20at%2018.27.30_2.jpeg" width="180" alt="Catatan GlassNote" /> | <img src="WhatsApp%20Image%202026-12-19%20at%2018.27.31_2.jpeg" width="180" alt="Cari GlassNote" /> | <img src="WhatsApp%20Image%202026-12-19%20at%2018.27.31%20(1)_2.jpeg" width="180" alt="Akun GlassNote" /> | <img src="WhatsApp%20Image%202026-12-19%20at%2018.27.32%20(1)_2.jpeg" width="180" alt="Tema GlassNote" /> | <img src="WhatsApp%20Image%202026-12-19%20at%2018.27.32_2.jpeg" width="180" alt="Pengaturan GlassNote" /> |
+| <img src="assets/screenshots/SS1.jpeg" width="180" alt="Catatan GlassNote" /> | <img src="assets/screenshots/SS2.jpeg" width="180" alt="Cari GlassNote" /> | <img src="assets/screenshots/SS3.jpeg" width="180" alt="Akun GlassNote" /> | <img src="assets/screenshots/SS4.jpeg" width="180" alt="Tema GlassNote" /> | <img src="assets/screenshots/SS5.jpeg" width="180" alt="Pengaturan GlassNote" /> |
 
 ## Fitur Utama
 
